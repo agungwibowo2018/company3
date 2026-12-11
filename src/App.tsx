@@ -68,7 +68,7 @@ export default function App() {
         <Summary t={t} />
         <Pillars t={t} />
         <About t={t} />
-        <Vision t={t} />
+        <Vision t={t} lang={lang} />
         <Contact t={t} />
       </main>
 

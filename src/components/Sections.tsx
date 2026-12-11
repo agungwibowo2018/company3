@@ -1,6 +1,7 @@
-import type { CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { ArrowUpRight, CheckCircle2, Quote } from "lucide-react";
 import { Eyebrow, ICONS, SmartImage, type IconKey } from "../lib";
+import { supabase } from "../lib/supabase";
 import { FALLBACK, IMAGES, type Copy } from "../content";
 
 const delay = (ms: number) => ({ "--reveal-delay": `${ms}ms` } as CSSProperties);
@@ -205,7 +206,21 @@ export function About({ t }: { t: Copy }) {
 /* ------------------------------------------------------------------ */
 /* Vision & mission                                                    */
 /* ------------------------------------------------------------------ */
-export function Vision({ t }: { t: Copy }) {
+export function Vision({ t, lang }: { t: Copy; lang: "ID" | "EN" }) {
+  const [quote, setQuote] = useState(t.vision.quote);
+  const [missions, setMissions] = useState<string[]>(t.vision.missions);
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      const { data } = await supabase.from("visi_misi").select("type, content, sort_order").eq("lang", lang).order("sort_order", { ascending: true });
+      if (cancelled || !data) return;
+      const v = (data as any[]).find((r: any) => r.type === "vision");
+      const ms = (data as any[]).filter((r: any) => r.type === "mission").map((r: any) => r.content);
+      if (v) setQuote(v.content);
+      if (ms.length) setMissions(ms);
+    })();
+    return () => { cancelled = true; };
+  }, [lang]);
   return (
     <section
       id="visi-misi"
@@ -223,7 +238,7 @@ export function Vision({ t }: { t: Copy }) {
             03 — {t.vision.label}
           </span>
           <h2 className="relative mx-auto mt-5 max-w-4xl text-[26px] leading-[1.3] font-semibold tracking-[-0.01em] text-on-surface sm:text-[32px] sm:leading-[40px]">
-            {t.vision.quote}
+            {quote}
           </h2>
         </div>
 
@@ -236,7 +251,7 @@ export function Vision({ t }: { t: Copy }) {
           </div>
 
           <ol className="grid grid-cols-1 gap-5 md:grid-cols-3">
-            {t.vision.missions.map((m, i) => (
+            {missions.map((m, i) => (
               <li
                 key={m}
                 className="reveal flex flex-col gap-4 rounded-xl border border-outline-variant/25 bg-surface-container-low p-6 transition-colors duration-300 hover:border-tertiary/40"

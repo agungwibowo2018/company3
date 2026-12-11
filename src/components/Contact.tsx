@@ -13,6 +13,7 @@ import {
   Send,
 } from "lucide-react";
 import { LogoMark, SmartImage } from "../lib";
+import { supabase } from "../lib/supabase";
 import { FALLBACK, IMAGES, type Copy } from "../content";
 
 const EMAILS = [
@@ -31,14 +32,20 @@ export function Contact({ t }: { t: Copy }) {
     return () => window.clearTimeout(id);
   }, [sent]);
 
-  function onSubmit(e: FormEvent<HTMLFormElement>) {
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setSending(true);
-    window.setTimeout(() => {
-      setSending(false);
-      setSent(true);
-      (e.target as HTMLFormElement).reset();
-    }, 600);
+    const form = e.target as HTMLFormElement;
+    const fd = new FormData(form);
+    await supabase.from("contact_messages").insert({
+      name: String(fd.get("name") ?? ""),
+      email: String(fd.get("email") ?? ""),
+      subject: String(fd.get("subject") ?? ""),
+      message: String(fd.get("message") ?? ""),
+    });
+    setSending(false);
+    setSent(true);
+    form.reset();
   }
 
   const field =
@@ -214,3 +221,4 @@ export function Footer({ t }: { t: Copy }) {
     </footer>
   );
 }
+
