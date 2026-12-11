@@ -100,7 +100,7 @@ export function LogoMark({ className = "h-7 w-7" }: { className?: string }) {
     <svg
       viewBox="0 0 40 40"
       role="img"
-      aria-label="Sorong Coal Enterprise"
+      aria-label="PT. Sorong Tbk"
       className={className}
     >
       <defs>

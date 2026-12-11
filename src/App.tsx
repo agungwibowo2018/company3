@@ -19,8 +19,8 @@ export default function App() {
     document.documentElement.lang = lang === "ID" ? "id" : "en";
     document.title =
       lang === "ID"
-        ? "Sorong Coal Enterprise — Profil Perusahaan"
-        : "Sorong Coal Enterprise — Company Profile";
+        ? "PT. Sorong Tbk — Profil Perusahaan"
+        : "PT. Sorong Tbk — Company Profile";
   }, [lang]);
 
   useEffect(() => {

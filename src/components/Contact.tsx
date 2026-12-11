@@ -198,7 +198,7 @@ export function Footer({ t }: { t: Copy }) {
             className="flex items-center gap-2.5 text-headline-sm font-bold text-on-surface"
           >
             <LogoMark className="h-8 w-8" />
-            Sorong Coal Enterprise
+            PT. Sorong Tbk
           </a>
           <nav className="flex flex-wrap gap-x-7 gap-y-3">
             {t.footer.links.map((l) => (

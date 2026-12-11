@@ -76,7 +76,7 @@ const ID = {
   summary: {
     tag: "Operational Excellence",
     title: "Gerbang Logistik Strategis di Jantung Indonesia Timur",
-    body: "Sorong Coal Enterprise mengelola seluruh rantai pasok batubara dari hulu ke hilir dengan efisiensi tinggi. Letak geografis Sorong di Provinsi Papua Barat Daya memberikan keunggulan logistik maritim yang menghubungkan pasokan energi langsung ke berbagai pusat pertumbuhan industri baru.",
+    body: "PT. Sorong Tbk mengelola seluruh rantai pasok batubara dari hulu ke hilir dengan efisiensi tinggi. Letak geografis Sorong di Provinsi Papua Barat Daya memberikan keunggulan logistik maritim yang menghubungkan pasokan energi langsung ke berbagai pusat pertumbuhan industri baru.",
     points: [
       "Infrastruktur pelabuhan muat modern berkapasitas tinggi",
       "Manajemen rantai pasok terintegrasi berbasis teknologi digital",
@@ -112,7 +112,7 @@ const ID = {
     kicker: "Profil Perusahaan",
     lead: "Sejarah perusahaan, kepatuhan Good Mining Practice, dan nilai-nilai inti yang memandu setiap langkah kami.",
     sub: "Perjalanan & Komitmen Good Mining Practice",
-    p1: "Berdiri dengan visi membangun ketahanan energi nasional dari ujung timur Indonesia, Sorong Coal Enterprise secara konsisten menerapkan praktik pertambangan yang baik (Good Mining Practice). Kami mengintegrasikan teknologi modern dengan kearifan lokal guna menghasilkan nilai tambah ekonomi yang berkelanjutan.",
+    p1: "Berdiri dengan visi membangun ketahanan energi nasional dari ujung timur Indonesia, PT. Sorong Tbk secara konsisten menerapkan praktik pertambangan yang baik (Good Mining Practice). Kami mengintegrasikan teknologi modern dengan kearifan lokal guna menghasilkan nilai tambah ekonomi yang berkelanjutan.",
     p2: "Setiap tahapan penambangan dipantau secara transparan untuk menjamin efisiensi energi, perlindungan ekosistem, serta kepatuhan hukum yang berlaku di Republik Indonesia.",
     values: [
       {
@@ -227,7 +227,7 @@ const EN: Copy = {
   summary: {
     tag: "Operational Excellence",
     title: "A Strategic Logistics Gateway in the Heart of Eastern Indonesia",
-    body: "Sorong Coal Enterprise manages the entire coal supply chain from upstream to downstream with high efficiency. Sorong's geography in Southwest Papua Province provides a maritime logistics advantage that connects energy supply directly to new centres of industrial growth.",
+    body: "PT. Sorong Tbk manages the entire coal supply chain from upstream to downstream with high efficiency. Sorong's geography in Southwest Papua Province provides a maritime logistics advantage that connects energy supply directly to new centres of industrial growth.",
     points: [
       "High-capacity modern coal loading port infrastructure",
       "Integrated supply chain management built on digital technology",
@@ -263,7 +263,7 @@ const EN: Copy = {
     kicker: "Company Profile",
     lead: "Our company history, Good Mining Practice compliance, and the core values guiding every step we take.",
     sub: "Journey & Good Mining Practice Commitment",
-    p1: "Founded on a vision of building national energy resilience from the eastern tip of Indonesia, Sorong Coal Enterprise consistently applies good mining practice. We integrate modern technology with local wisdom to deliver sustainable economic value.",
+    p1: "Founded on a vision of building national energy resilience from the eastern tip of Indonesia, PT. Sorong Tbk consistently applies good mining practice. We integrate modern technology with local wisdom to deliver sustainable economic value.",
     p2: "Every stage of mining is monitored transparently to guarantee energy efficiency, ecosystem protection, and compliance with the laws of the Republic of Indonesia.",
     values: [
       {
